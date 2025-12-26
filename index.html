@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .neo-card {
+            background: #f0f2f5;
+            box-shadow: 10px 10px 19px #d1d9e6, -10px -10px 19px #ffffff;
+            transition: all 0.3s ease;
+        }
+        .neo-card:hover {
+            background: linear-gradient(145deg, #ff014f, #d11414);
+            color: white !important;
+            transform: translateY(-10px);
+        }
+        .neo-card:hover i, .neo-card:hover h3 { color: white; }
+    </style>
+</head>
+<body class="bg-[#ecf0f3] text-gray-800 font-sans">
+
+    <nav class="flex justify-between items-center px-10 py-6 sticky top-0 bg-[#ecf0f3] z-50">
+        <div class="text-2xl font-bold tracking-widest text-gray-700">INBIO</div>
+        <ul class="hidden md:flex space-x-8 text-sm font-semibold uppercase text-gray-600">
+            <li class="hover:text-[#ff014f] cursor-pointer">Home</li>
+            <li class="hover:text-[#ff014f] cursor-pointer">Features</li>
+            <li class="hover:text-[#ff014f] cursor-pointer">Portfolio</li>
+           <a href="resume.html"><li class="hover:text-[#ff014f] cursor-pointer">Resume</li></a>
+            <li class="hover:text-[#ff014f] cursor-pointer">Contact</li>
+        </ul>
+        <!-- <button class="bg-[#ff014f] text-white px-6 py-2 rounded-lg shadow-lg hover:bg-black transition">BUY NOW</button> -->
+    </nav>
+
+    <section class="container mx-auto px-10 py-20 flex flex-col-reverse md:flex-row items-center border-b border-gray-300">
+    <div class="md:w-1/2 mt-10 md:mt-0">
+        <p class="uppercase tracking-widest text-sm mb-4">Welcome to my world</p>
+        <h1 class="text-6xl font-extrabold mb-4">
+            Hi, I'm <span id="typing-text" class="text-[#ff014f]"></span><span class="animate-pulse text-[#ff014f]">|</span>
+        </h1>
+        <h2 class="text-4xl font-bold mb-6 text-gray-700">a <span class="text-black">React Developer.</span></h2>
+        <p class="text-gray-500 max-w-lg leading-relaxed mb-10">
+            I specialize in building interactive, component-driven user interfaces. I turn complex problems into elegant, high-performance web applications.
+        </p>
+        
+        <div class="flex space-x-20">
+            <div>
+                <p class="uppercase text-sm mb-4 font-bold text-gray-500">Find with me</p>
+                <div class="flex space-x-4">
+                    <div class="neo-card w-12 h-12 flex items-center justify-center rounded-lg cursor-pointer"><i class="fab fa-github text-gray-700"></i></div>
+                    <div class="neo-card w-12 h-12 flex items-center justify-center rounded-lg cursor-pointer"><i class="fab fa-linkedin-in text-gray-700"></i></div>
+                </div>
+            </div>
+            <div>
+                <p class="uppercase text-sm mb-4 font-bold text-gray-500">Best Skill On</p>
+                <div class="flex space-x-4">
+                    <div class="neo-card w-12 h-12 flex items-center justify-center rounded-lg cursor-pointer"><i class="fab fa-react text-[#61DAFB]"></i></div>
+                    <div class="neo-card w-12 h-12 flex items-center justify-center rounded-lg cursor-pointer"><i class="fab fa-js text-[#F7DF1E]"></i></div>
+                    <div class="neo-card w-12 h-12 flex items-center justify-center rounded-lg cursor-pointer"><i class="fas fa-wind text-[#38B2AC]"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="md:w-1/2 flex justify-end">
+        <div class="neo-card p-4 rounded-2xl">
+            <img src="./Calm in a Crowded City.png" alt="Profile" class="rounded-xl grayscale hover:grayscale-0 transition duration-500" style="width: 400px;">
+        </div>
+    </div> -->
+</section>
+
+<script>
+    const text = "Rukky Melody"; // <--- Put your name here!
+    let index = 0;
+    const speed = 150; // Speed in milliseconds
+
+    function typeWriter() {
+        if (index < text.length) {
+            document.getElementById("typing-text").innerHTML += text.charAt(index);
+            index++;
+            setTimeout(typeWriter, speed);
+        }
+    }
+
+    // Start the effect when the page loads
+    window.onload = typeWriter;
+</script>
+
+    <section class="container mx-auto px-10 py-20">
+        <p class="text-[#ff014f] uppercase tracking-widest text-sm mb-4">Features</p>
+        <h2 class="text-5xl font-bold mb-12 text-gray-800">What I Do</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="neo-card p-10 rounded-2xl group">
+                <i class="fas fa-tools text-4xl text-[#ff014f] mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">IT Support</h3>
+                <p class="text-gray-500 group-hover:text-white">Providing technical assistance, hardware troubleshooting, and system maintenance to ensure seamless operations.</p>
+            </div>
+
+            <div class="neo-card p-10 rounded-2xl group">
+                <i class="fas fa-code text-4xl text-[#ff014f] mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Web App Development</h3>
+                <p class="text-gray-500 group-hover:text-white">Building responsive, high-performance web applications tailored to solve complex user problems.</p>
+            </div>
+
+            <div class="neo-card p-10 rounded-2xl group">
+                <i class="fab fa-python text-4xl text-[#ff014f] mb-6"></i>
+                <h3 class="text-2xl font-bold mb-4">Django Framework</h3>
+                <p class="text-gray-500 group-hover:text-white">Developing robust back-end systems and secure APIs using the "batteries-included" Python framework.</p>
+            </div>
+        </div>
+    </section>
+<footer class="container mx-auto px-10 py-20 border-t border-gray-300">
+        <div class="flex flex-col items-center text-center">
+            <div class="text-2xl font-bold tracking-widest text-gray-700 mb-8">INBIO</div>
+            
+            <div class="flex space-x-6 mb-10">
+                <div class="neo-card w-14 h-14 flex items-center justify-center rounded-full cursor-pointer group">
+                    <i class="fab fa-facebook-f text-gray-700 group-hover:text-white"></i>
+                </div>
+                <div class="neo-card w-14 h-14 flex items-center justify-center rounded-full cursor-pointer group">
+                    <i class="fab fa-instagram text-gray-700 group-hover:text-white"></i>
+                </div>
+                <div class="neo-card w-14 h-14 flex items-center justify-center rounded-full cursor-pointer group">
+                    <i class="fab fa-linkedin-in text-gray-700 group-hover:text-white"></i>
+                </div>
+            </div>
+
+            <p class="text-gray-500 text-sm tracking-wide">
+                © 2025. All rights reserved by <span class="text-[#ff014f] font-semibold">Rukky Melody</span>
+            </p>
+            
+            <div class="mt-4 flex space-x-4 text-xs font-semibold uppercase text-gray-400">
+                <a href="#" class="hover:text-[#ff014f]">Terms of Service</a>
+                <span>|</span>
+                <a href="#" class="hover:text-[#ff014f]">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

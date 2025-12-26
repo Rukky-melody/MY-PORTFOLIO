@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <div class="resume-download-container">
+    <a href="MY RESUME.pdf" 
+       download="Melody_Ofumana_CV.pdf" 
+       class="resume-link">
+        <i class="fas fa-download"></i>
+        <span>Download My CV</span>
+    </a>
+</div>
+
+<style>
+    /* This centers the button perfectly in the middle of the page */
+    .resume-download-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 50px 0;
+        background: #ecf0f3; /* Matches the InBio background */
+    }
+
+    .resume-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 40px;
+        background: #ecf0f3;
+        border-radius: 50px; /* Rounded pill shape looks more modern */
+        color: #ff014f;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        
+        /* Neumorphic shadow - popping out */
+        box-shadow: 9px 9px 16px #d1d9e6, 
+                   -9px -9px 16px #ffffff;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .resume-link:hover {
+        transform: scale(1.05); /* Slight grow effect */
+        color: #ff014f;
+        /* Stronger shadow on hover */
+        box-shadow: 12px 12px 20px #d1d9e6, 
+                   -12px -12px 20px #ffffff;
+    }
+
+    .resume-link:active {
+        /* Neumorphic shadow - pressed in */
+        box-shadow: inset 6px 6px 12px #d1d9e6, 
+                    inset -6px -6px 12px #ffffff;
+        transform: scale(0.98);
+    }
+
+    .resume-link i {
+        font-size: 1.1rem;
+        transition: transform 0.3s ease;
+    }
+
+    .resume-link:hover i {
+        transform: translateY(3px); /* Icon dips down slightly on hover */
+    }
+</style>
+</body>
+</html>
